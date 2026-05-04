@@ -3,4 +3,5 @@ export const navItems =[
 	{ label: 'Datos', path: '/data' },
 	{ label: 'Planos', path: '/plans' },
 	{ label: 'Acerca de', path: '/about' },
+	{ label: 'Contactanos', path: '/contact'},
 ]
