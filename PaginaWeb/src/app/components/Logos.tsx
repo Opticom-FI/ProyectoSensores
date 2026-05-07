@@ -5,15 +5,15 @@ import { Box, Grid, Link, Typography } from '@mui/material';
 const Logos = () => {
 	return (
 		<Box
-			sx={{
+			sx={{/*
 				display: 'flex',
 				justifyContent: 'center',
 				alignItems: 'center',
-				flexWrap: 'wrap',
+				flexWrap: 'wrap',*/   //No hay más de un elemento por lo que no es necesario
 				color:'black',
 				backgroundColor:'#D9D9D9',
 				borderBottom: '3px solid #e20e0e',
-				height:'100px'
+				height:'100%'//Se cambia a 100% para que no este limitada la altura
 			}}
 		>
 			<Grid container
@@ -21,6 +21,10 @@ const Logos = () => {
 					//border:'2px solid black',
 					width: '100%',
 					height: '100%',
+					display : 'flex',			//Se agrega el centrado de elementos para que al hacerce pequeño se centre correctamente
+					justifyContent: 'center',
+					alignItems: 'center',
+					flexDirection : {xs:'column', md:'row'}//Para dispositivos pequeños cambia la orientación para que no trate de sobresalir del ancho de la pantalla
 				}}
 			>
 				<Grid size={6}
@@ -30,7 +34,7 @@ const Logos = () => {
 						display: 'flex',
 						justifyContent: 'center',
 						alignItems: 'center',
-						gap: '5px'
+						//gap: '5px'
 					}}
 				>
 					<Link href="https://www.unam.mx" target="_blank">

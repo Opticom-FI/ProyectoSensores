@@ -5,8 +5,8 @@ import { Box, Grid, Link, Typography } from '@mui/material';
 
 const Logos = () => {
     return (
-        <Box sx={{ backgroundColor: '#333', color: 'white' }}>
-            <Box
+        <Box sx={{ backgroundColor: '#333', color: 'white' , width: '100%'}}> {/*Se le agrega widht para que en todas los dispositivos se ajuste al ancho de la pantalla*/}
+            <Box 
                 sx={{
                     //border:'2px solid black',
                     display: 'flex',
@@ -15,7 +15,7 @@ const Logos = () => {
                     flexWrap: 'wrap',
                     color:'black',
                     backgroundColor:'#333',
-                    height:'160px',
+                    //height:'160px',
                     padding: '10px',
                     marginTop: '20px',
                 }}
@@ -24,10 +24,12 @@ const Logos = () => {
                     sx={{
                         //border:'2px solid black',
                         width: '100%',
-                        height: '100%',
+                        //height: '100%', Un poco inecesario, lo limita
+                        justifyContent: 'center',
+                        marginBottom: '15px' //Para que no se junte tanto con la siguiente parte
                     }}
                 >
-                    <Grid size={6}
+                    <Grid size={10}
                         sx={{
                             //border:'2px solid green',
                             display: 'flex',
@@ -98,7 +100,7 @@ const Logos = () => {
             </Box>
             <Box
                 sx={{
-                    width: '100%',
+                    //width: '100%', Para evitar que se redimensione pues la etiqueta padre ya lo tiene previamente
                     backgroundColor: 'red',
                     color: 'white',
                     textAlign: 'center',

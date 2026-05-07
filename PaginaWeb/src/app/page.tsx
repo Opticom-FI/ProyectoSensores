@@ -19,6 +19,9 @@ export default function Home() {
           width: '100%',
           maxWidth: '90%',
           height: 'fit-content',
+          flexDirection:{xs:'column' , md: 'row'},//Para que se organice más estéticamente
+          justifyContent: 'center',//Para centrar el contenido
+          alignItems: 'center'
         }}
       >
         <Grid size={12}
@@ -43,6 +46,7 @@ export default function Home() {
           Equipo Multidisciplinario para la Sostenibilidad hídrica (EMUSHI)
           </Typography>
         </Grid>
+
         <Grid size={6}
           sx={{
           //border: '2px solid green',
@@ -52,6 +56,7 @@ export default function Home() {
           gap: '15px',
           padding: '10px',
           position: "relative",
+          width:{xs:'70%' , md:'40%'}//Para que se redimensione menos feo
           }}
         >
         <Image src={'/Logonuevo.png'} width={0} height={0} alt="..." layout="responsive"/>
@@ -64,6 +69,7 @@ export default function Home() {
                 justifyContent: 'center',
                 alignItems: 'center',
                 padding: '10px',
+                width:{xs:'100%',md:'40%'} //Para que ocupe mejor el espacio en pantallas pequeñas
           }}
         >
           <Typography
