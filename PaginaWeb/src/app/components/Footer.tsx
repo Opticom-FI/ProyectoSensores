@@ -51,9 +51,6 @@ const Logos = () => {
                         <Link href="http://www.dict.unam.mx/" target="_blank">
                             <Image src = {'/LogoDiCT.png'} width={130} height={120} alt="..."/>
                         </Link>
-                        <Link href="https://www.ingenieria.unam.mx/uat/" target="_blank">
-                            <Image src = {'/LogoUAT.png'} width={120} height={110} alt="..."/>
-                        </Link>
                     </Grid>
 
                     <Grid size={6}
